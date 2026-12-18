@@ -1,7 +1,15 @@
+
 streamlit
-ultralytics
 opencv-python-headless
-pillow
-pandas
 numpy
+pandas
+pillow
+plotly
+fpdf2
+streamlit-image-comparison
+qrcode
+gTTS
+folium
+streamlit-folium
+
 
