@@ -453,6 +453,7 @@ def analyze_frame(img_rgb, cm_px, sens, r_hair, r_mod, r_deep):
     }
 
 # ---------------- MODE 1 & 2: IMAGE / LIVE CAMERA ----------------
+                # ---------------- MODE 1 & 2: IMAGE / LIVE CAMERA ----------------
 if mode in ("Upload Image", "Live Camera"):
     img_file = (
         st.file_uploader("Upload Wall / Beam / Column Image", type=["jpg", "jpeg", "png"])
@@ -510,7 +511,7 @@ if mode in ("Upload Image", "Live Camera"):
                     "bar": {"color": res["is_color"]},
                     "bgcolor": "#0f172a",
                     "steps": [
-                         {"range": [0, 45], "color": "rgba(239, 68, 68, 0.25)"},
+                        {"range": [0, 45], "color": "rgba(239, 68, 68, 0.25)"},
                         {"range": [45, 75], "color": "rgba(245, 158, 11, 0.25)"},
                         {"range": [75, 100], "color": "rgba(34, 197, 94, 0.25)"}
                     ]
@@ -576,8 +577,8 @@ if mode in ("Upload Image", "Live Camera"):
         with t4:
             st.image(res["annotated"], caption="Bounding Boxes (Red = Shear / Diagonal Risk)", use_container_width=True)
     else:
-        st.info("👆 Photo upload karo ya **Live Camera** chuno — aur **QR PDF**, **Voice Summary**, **3D Map**, aur **GPS Pinning** live dikhao!")
-
+        st.info("👆 Upload a photo or choose **Live Camera** to run full IS 456:2000 diagnostics, 3D mapping, and QR PDF certification.")
+        
 # ---------------- MODE 3: VIDEO SCAN ----------------
 elif mode == "Video Scan (.mp4)":
     vid_file = st.file_uploader("Upload Wall/Structure Walkthrough Video (.mp4 / .mov)", type=["mp4", "mov", "avi"])
